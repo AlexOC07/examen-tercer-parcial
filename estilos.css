@@ -1,0 +1,178 @@
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #e0f7fa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+.navbar {
+  background: linear-gradient(90deg, #0072ff, #00c6ff);
+  box-shadow: 0 4px 15px rgba(0, 198, 255, 0.6);
+}
+.navbar-brand {
+  font-weight: 900;
+  font-size: 1.8rem;
+  letter-spacing: 3px;
+  color: #e0f7fa !important;
+  text-shadow: 0 0 10px #00c6ff, 0 0 20px #00b3ff;
+}
+.navbar-text {
+  font-style: italic;
+  color: #a0f0ff;
+  text-shadow: 0 0 8px #00cfff;
+  font-size: 1.1rem;
+}
+main.container {
+  padding-top: 4.5rem;
+  padding-bottom: 2rem;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+h2.section-title {
+  border-bottom: 3px solid #00c6ff;
+  padding-bottom: 0.3rem;
+  margin-bottom: 2rem;
+  text-shadow: 0 0 8px #00c6ff;
+  font-weight: 700;
+  font-size: 2.2rem;
+  text-align: center;
+}
+/* Cards transparencia y color */
+.card.custom-card {
+  background-color: rgba(0, 198, 255, 0.1);
+  border: none;
+  color: #caf0f8;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  padding: 1.5rem;
+}
+.card.custom-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px #00c6ffcc;
+}
+.card.custom-card .card-title {
+  color: #00c6ff;
+  font-weight: 700;
+}
+/* Texto principal */
+.lead.text-info {
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  font-weight: 600;
+  text-shadow: 0 0 5px #0080b3;
+}
+/* Tabla personalizada */
+table.table-custom {
+  background: rgba(0, 198, 255, 0.12);
+  color: #e0f7fa;
+  box-shadow: 0 0 25px rgba(0, 198, 255, 0.3);
+  border-radius: 12px;
+  border-collapse: separate !important;
+  border-spacing: 0 1em;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  max-width: 800px;
+}
+table.table-custom thead tr th {
+  background: #0072ff;
+  color: #caf0f8;
+  text-shadow: 0 0 6px #00c6ff;
+  border: none;
+  border-radius: 12px 12px 0 0;
+}
+table.table-custom tbody tr:hover {
+  background: rgba(0, 198, 255, 0.3);
+}
+table.table-custom tbody tr td {
+  background: rgba(0, 198, 255, 0.06);
+  padding: 15px 20px;
+  border: none;
+  border-radius: 8px;
+  vertical-align: middle;
+}
+/* Formulario */
+.form-control {
+  background: rgba(255, 255, 255, 0.15);
+  color: #e0f7fa;
+  border: none;
+  border-radius: 12px;
+  box-shadow: inset 0 0 8px rgba(0, 198, 255, 0.6);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+.form-control:focus {
+  background: rgba(255, 255, 255, 0.3);
+  color: #003f5c;
+  font-weight: 700;
+  box-shadow: 0 0 10px #00c6ff;
+}
+.btn-info {
+  font-weight: 900;
+  border-radius: 25px;
+  box-shadow: 0 0 20px #00c6ff;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+.btn-info:hover {
+  background: #0072ff;
+  color: #caf0f8;
+  box-shadow: 0 0 25px #00c6ff;
+}
+#mensaje-exito {
+  display: none;
+  color: #2ecc71;
+  font-weight: 700;
+  margin-top: 1rem;
+  text-align: center;
+  text-shadow: 0 0 5px #27ae60;
+}
+/* Footer */
+footer {
+  background-color: #001f3f;
+  color: #a0f0ff;
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  box-shadow: inset 0 4px 15px rgba(0, 198, 255, 0.6);
+  margin-top: 3rem;
+}
+/* Botón WhatsApp flotante */
+.btn-whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #00c6ff;
+  color: white;
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  box-shadow: 0 0 15px #00c6ffaa;
+  transition: background-color 0.3s ease;
+  z-index: 1050;
+}
+.btn-whatsapp:hover {
+  background-color: #0072ff;
+  text-decoration: none;
+  color: white;
+}
+/* Imagenes más pequeñas*/
+img.img-fluid {
+  max-width: 250px;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+/* carousel galería ancho menor */
+#carouselGaleria {
+  max-width: 320px;
+  margin-left: auto;
+  margin-right: auto;
+}
